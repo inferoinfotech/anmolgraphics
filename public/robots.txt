@@ -4,23 +4,20 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-# AI & LLM Crawlers
+# GPTBot
 User-agent: GPTBot
 Allow: /
 Disallow: /admin/
 Disallow: /api/
 
+# ClaudeBot
 User-agent: ClaudeBot
 Allow: /
 Disallow: /admin/
 Disallow: /api/
 
+# PerplexityBot
 User-agent: PerplexityBot
-Allow: /
-Disallow: /admin/
-Disallow: /api/
-
-User-agent: Google-Extended
 Allow: /
 Disallow: /admin/
 Disallow: /api/
@@ -28,6 +25,5 @@ Disallow: /api/
 # Host
 Host: https://anmolgraphics.in
 
-# Sitemaps & LLM Context
+# Sitemaps
 Sitemap: https://anmolgraphics.in/sitemap.xml
-# LLMs context: https://anmolgraphics.in/llms.txt

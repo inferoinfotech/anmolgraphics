@@ -9,7 +9,7 @@ const HeroSection = () => {
     return (
         <>
             <HeroHighlight className="text-center">
-                <section className="py-16">
+                <section className="pt-16 pb-0">
                     <div className="px-4 mx-auto sm:px-6 lg:px-8">
                         <div className="max-w-2xl mx-auto text-center">
                             <h1 className="px-6 text-md md:text-lg text-gray-600 font-inter">&ldquo;Trusted Identity Card Manufacturer for Businesses &amp; Schools&rdquo;</h1>
@@ -64,7 +64,7 @@ const HeroSection = () => {
                     <div className="relative">
                         <div className="absolute inset-0 h-2/3"></div>
                         <div className="relative mx-auto">
-                            <div className="max-w-[375px] lg:max-w-7xl py-3 sm:py-10 md:py-12 mt-5 md:mt-12 lg:mx-auto">
+                            <div className="max-w-[375px] lg:max-w-7xl pt-3 sm:pt-10 md:pt-12 pb-0 mt-5 md:mt-12 lg:mx-auto">
                                 <InfiniteMovingCards />
                             </div>
                         </div>

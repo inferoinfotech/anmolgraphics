@@ -3,6 +3,7 @@ import FeatureProducts from "@/components/HomePage/FeatureProducts";
 import HeroSection from "@/components/HomePage/HeroSection";
 import IndustrySolutions from "@/components/HomePage/IndustrySolutions";
 import Testimonial from "@/components/HomePage/Testimonial";
+import TiltedMarquee from "@/components/HomePage/TiltedMarquee";
 import WhyChooseUs from "@/components/HomePage/WhyChooseUs";
 import StructuredDataScript from "@/components/SEO/StructuredDataScript";
 
@@ -33,6 +34,7 @@ export default function Home() {
       <StructuredDataScript data={schema} />
       <section className="">
         <HeroSection />
+        <TiltedMarquee />
         <WhyChooseUs />
         <FeatureProducts />
         <Testimonial />

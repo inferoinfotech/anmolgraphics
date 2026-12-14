@@ -5,7 +5,7 @@ import { GlowingEffect } from '../ui/glowing-effect';
 const WhyChooseUs = () => {
   return (
     <>
-      <div className='py-10 md:py-32 max-w-[1440px] mx-auto px-4 lg:px-0'>
+      <div className='pt-7 sm:pt-10 pb-10 md:pb-32 max-w-[1440px] mx-auto px-4 lg:px-0'>
         <span className='flex items-center gap-2 bg-[#f3f3f3] max-w-fit px-2 py-1 text-xs font-inter rounded-md'>
           <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14">
             <g>
